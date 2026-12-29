@@ -5,3 +5,5 @@ out/
 *.idsig
 raydial-*.txt
 .DS_Store
+*.zip
+password*

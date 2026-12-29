@@ -3,6 +3,8 @@
 **English** · [Русский](README.ru.md)
 
 [![Build](https://github.com/adentxxx/raydial/actions/workflows/build.yml/badge.svg)](https://github.com/adentxxx/raydial/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84)
 
 A calm home screen for Android TV. A big clock, a wheel of large app icons and a beam of light that takes its colour from the app you select. Nothing else: no banners, no recommendations, no ads.
 
@@ -63,7 +65,7 @@ Raydial needs Android 8.0 or newer. Without OpenGL ES 3 it shows a simpler backg
 - 🐞 **Something broke:** [open an issue](https://github.com/adentxxx/raydial/issues/new/choose)
 - 🔧 **Your own version or fix:** fork, make a branch, open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-How it is built inside: [docs/SDD.md](docs/SDD.md).
+How it is built inside: [design document](docs/SDD.md). What changed: [changelog](CHANGELOG.md). Please keep to the [code of conduct](.github/CODE_OF_CONDUCT.md).
 
 ## License
 

@@ -114,6 +114,8 @@ What is not covered automatically: shaders on real GPUs, and `Main`.
 
 `build.sh` uses packages from the Ubuntu archive, without Gradle and the Android SDK. Without a key it signs with a throwaway debug key. The release key is kept by the owner and is never in the repository.
 
+`tools/release.sh` builds the signed APK, the archive with installers and the checksums. They are attached to a GitHub release and are never committed.
+
 Versions follow [semver](https://semver.org). `versionCode` grows by 1 with every release.
 
 ## 11. Known limits and plans
