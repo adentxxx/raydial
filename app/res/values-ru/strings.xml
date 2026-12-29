@@ -1,0 +1,14 @@
+<resources>
+  <string name="more">Ещё</string>
+  <string name="settings">Настройки</string>
+  <string name="cannot_open">Не удалось открыть</string>
+  <!-- Order matters: see Ui.LABELS -->
+  <string-array name="menu">
+    <item>Переместить</item>
+    <item>Убрать в «Ещё»</item>
+    <item>На главный экран</item>
+    <item>О приложении и удаление</item>
+    <item>Выключить звуки</item>
+    <item>Включить звуки</item>
+  </string-array>
+</resources>

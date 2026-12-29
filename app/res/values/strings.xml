@@ -1,0 +1,15 @@
+<resources>
+  <string name="app_name" translatable="false">Raydial</string>
+  <string name="more">More</string>
+  <string name="settings">Settings</string>
+  <string name="cannot_open">Could not open</string>
+  <!-- Order matters: see Ui.LABELS -->
+  <string-array name="menu">
+    <item>Move</item>
+    <item>Move to More</item>
+    <item>Add to home screen</item>
+    <item>App info and uninstall</item>
+    <item>Turn sounds off</item>
+    <item>Turn sounds on</item>
+  </string-array>
+</resources>

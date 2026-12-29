@@ -1,0 +1,19 @@
+name: "Bug / Ошибка"
+description: "Something works wrong. / Что-то работает не так."
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happens and what did you expect? / Что происходит и чего вы ждали?" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "How to repeat it / Как повторить" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: "Device, Android and Raydial versions / Устройство, версии Android и Raydial" }
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes: { label: "raydial-report.txt", render: text }

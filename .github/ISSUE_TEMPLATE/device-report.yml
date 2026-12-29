@@ -1,0 +1,41 @@
+name: "Device report / Отчёт об устройстве"
+description: "Tell us how Raydial works on your TV or box. / Расскажите, как Raydial работает у вас."
+title: "[Device] "
+labels: [device]
+body:
+  - type: input
+    id: device
+    attributes: { label: "Device / Устройство", placeholder: "Xiaomi TV Box S 3rd Gen (MiTV-AFMU0)" }
+    validations: { required: true }
+  - type: input
+    id: android
+    attributes: { label: "Android version / Версия Android", placeholder: "14, Google TV" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "Raydial version / Версия Raydial", placeholder: "1.0.0-beta.1" }
+    validations: { required: true }
+  - type: dropdown
+    id: result
+    attributes:
+      label: "Result / Результат"
+      options: ["✅ Works / Работает", "⚠️ Works with problems / Работает с проблемами", "❌ Does not work / Не работает"]
+    validations: { required: true }
+  - type: dropdown
+    id: smooth
+    attributes:
+      label: "Is the wheel smooth? / Плавно ли крутится колесо?"
+      options: ["Yes / Да", "Sometimes stutters / Иногда дёргается", "No / Нет"]
+    validations: { required: true }
+  - type: dropdown
+    id: home
+    attributes:
+      label: "Does the Home button open Raydial? / Открывает ли его кнопка «Домой»?"
+      options: ["Yes, right away / Да, сразу", "Yes, after disabling the stock screen / Да, после отключения стандартного", "No / Нет", "Did not try / Не проверял"]
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes: { label: "raydial-report.txt", description: "Run `raydial.sh report <ip>` or `raydial.ps1 report <ip>` and paste the text. / Выполните команду и вставьте текст.", render: text }
+  - type: textarea
+    id: notes
+    attributes: { label: "Anything else / Что ещё заметили" }
