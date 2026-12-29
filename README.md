@@ -40,7 +40,7 @@ You need a computer with [adb](https://developer.android.com/tools/releases/plat
 
 | Device | Chip, memory | Android | Raydial | Result |
 |---|---|---|---|---|
-| Xiaomi TV Box S 3rd Gen (MiTV-AFMU0) | Amlogic S905X5M, 2 GB | 14, Google TV | build before the rename (1.9) | ✅ Works |
+| Xiaomi TV Box S 3rd Gen (MiTV-AFMU0) | Amlogic S905X5M, 2 GB | 14, Google TV | 1.0.0-beta.1 | ✅ Works |
 
 ✅ works · ⚠️ works with problems · ❌ does not work
 

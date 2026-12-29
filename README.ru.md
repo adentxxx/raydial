@@ -40,7 +40,7 @@
 
 | Устройство | Чип, память | Android | Raydial | Результат |
 |---|---|---|---|---|
-| Xiaomi TV Box S 3rd Gen (MiTV-AFMU0) | Amlogic S905X5M, 2 ГБ | 14, Google TV | сборка до переименования (1.9) | ✅ Работает |
+| Xiaomi TV Box S 3rd Gen (MiTV-AFMU0) | Amlogic S905X5M, 2 ГБ | 14, Google TV | 1.0.0-beta.1 | ✅ Работает |
 
 ✅ работает · ⚠️ работает с проблемами · ❌ не работает
 
