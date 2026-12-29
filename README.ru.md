@@ -3,6 +3,8 @@
 [English](README.md) · **Русский**
 
 [![Build](https://github.com/adentxxx/raydial/actions/workflows/build.yml/badge.svg)](https://github.com/adentxxx/raydial/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84)
 
 Спокойный главный экран для Android TV. Большие часы, колесо с крупными иконками и луч света, который берёт цвет у выбранного приложения. Больше ничего: ни баннеров, ни рекомендаций, ни рекламы.
 
@@ -63,7 +65,7 @@
 - 🐞 **Что-то сломалось:** [создайте issue](https://github.com/adentxxx/raydial/issues/new/choose)
 - 🔧 **Своя версия или исправление:** форк, ветка, pull request. Подробнее в [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Писать можно и по-русски, и по-английски. Как всё устроено внутри: [docs/SDD.md](docs/SDD.md).
+Писать можно и по-русски, и по-английски. Как всё устроено внутри: [проектный документ](docs/SDD.md). Что изменилось: [список изменений](CHANGELOG.md). Пожалуйста, соблюдайте [правила общения](.github/CODE_OF_CONDUCT.md).
 
 ## Лицензия
 

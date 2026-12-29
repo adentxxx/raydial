@@ -1,18 +1,38 @@
 name: Build
+
 on:
-  push: { branches: [main] }
+  push:
+    branches: [main]
   pull_request:
-permissions: { contents: read }
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+      - name: No keys or built files in the repository
+        run: |
+          if git ls-files | grep -iE '\.(jks|keystore|apk|idsig|zip)$'; then
+            echo "::error::Remove these files. Builds belong to Releases, keys belong to nobody but their owner."
+            exit 1
+          fi
       - name: Install tools
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q openjdk-17-jdk-headless aapt apksigner dalvik-exchange zipalign libandroid-23-java shellcheck
-      - run: shellcheck -e SC2012 build.sh tools/raydial.sh
-      - run: bash build.sh
-      - uses: actions/upload-artifact@v4
-        with: { name: raydial-debug, path: out/raydial.apk }
+      - name: Check scripts
+        run: shellcheck -e SC2012 build.sh tools/*.sh
+      - name: Test and build
+        run: bash build.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: raydial-debug
+          path: out/raydial.apk

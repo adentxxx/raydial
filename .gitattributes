@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.webp binary
+*.mp4 binary
+*.wav binary
+*.ttf binary
+*.frag linguist-language=GLSL
+*.vert linguist-language=GLSL

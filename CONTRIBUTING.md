@@ -17,7 +17,8 @@ English and Russian are both fine. / Можно писать по-русски �
 2. Fork the repository and make a branch, for example `feature/simple-background`.
 3. Build and test: `bash build.sh` (Ubuntu or WSL, the packages are listed at the top of the file). The tests run by themselves.
 4. Try it on a real device if you can, and say which one.
-5. Open a pull request into `main`. One change per pull request. A video or screenshot helps if it is visible on the screen.
+5. Add a line under "Unreleased" in `CHANGELOG.md` if users will notice the change.
+6. Open a pull request into `main`. One change per pull request. A video or screenshot helps if it is visible on the screen.
 
 The owner, [@adentxxx](https://github.com/adentxxx), decides what is merged. A "no" is about the project's direction, not about you: your fork is welcome to go its own way.
 
@@ -34,6 +35,7 @@ The owner, [@adentxxx](https://github.com/adentxxx), decides what is merged. A "
 - No libraries.
 - New text goes to `values/strings.xml` and `values-ru/strings.xml`. Other languages are welcome: copy the file to `values-xx`.
 - If the design changes, update `docs/SDD.md`.
+- Never commit built files or signing keys: the build stops if it finds them.
 - Change `raydial.sh` and `raydial.ps1` together.
 
 By contributing you agree that your code is released under the MIT license.
